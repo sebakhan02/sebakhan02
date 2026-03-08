@@ -1,8 +1,11 @@
 # Hi, I'm Sebakhan Tech Guy 👋
 
-Backend-focused software engineer building scalable platforms and complex data-driven systems.
+Full-stack software engineer building scalable platforms and complex data-driven systems.
 
-I work mainly on **travel, booking, and logistics platforms**, designing backend architectures that handle real-world operational rules, regulatory systems, and high-structure data models.
+I primarily work with **Angular on the frontend** and **Django-based architectures on the backend**, designing systems that handle real-world operational rules, regulatory frameworks, and highly structured data models.
+
+My work often focuses on **travel, booking, and logistics platforms**, where reliability, clear data design, and scalable APIs are critical.
+
 
 ---
 
