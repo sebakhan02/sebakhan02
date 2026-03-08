@@ -1,4 +1,4 @@
-# Hi, I'm Sebakhhan Technologies 👋
+# Hi, I'm Sebakhan Tech Guy 👋
 
 Backend-focused software engineer building scalable platforms and complex data-driven systems.
 
