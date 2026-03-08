@@ -1,16 +1,70 @@
-## Hi there 👋
+# Hi, I'm Sebakhhan Technologies 👋
 
-<!--
-**sebakhan02/sebakhan02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused software engineer building scalable platforms and complex data-driven systems.
 
-Here are some ideas to get you started:
+I work mainly on **travel, booking, and logistics platforms**, designing backend architectures that handle real-world operational rules, regulatory systems, and high-structure data models.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# 🚀 What I'm Currently Working On
+
+* Building a **scalable travel & booking ecosystem**
+* Designing **regulatory pricing and permit systems**
+* Developing **high-performance APIs** using REST and GraphQL
+* Engineering **backend architectures for service marketplaces**
+
+---
+
+# 🧠 Technical Focus
+
+* Backend architecture
+* Complex data modeling
+* Scalable API design
+* Platform engineering
+* Performance optimization
+
+---
+
+# 🛠 Tech Stack
+
+### Backend
+
+![Python](https://img.shields.io/badge/Python-Backend-blue)
+![Django](https://img.shields.io/badge/Django-Framework-green)
+![DRF](https://img.shields.io/badge/Django%20REST%20Framework-API-red)
+![GraphQL](https://img.shields.io/badge/GraphQL-API-pink)
+
+### Database
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-blue)
+
+### Frontend
+
+![Angular](https://img.shields.io/badge/Angular-Frontend-red)
+
+### Tools & Environment
+
+![Git](https://img.shields.io/badge/Git-Version%20Control-orange)
+![Linux](https://img.shields.io/badge/Linux-Environment-black)
+![Cloud](https://img.shields.io/badge/Cloud-Infrastructure-blue)
+
+---
+
+## Interests
+
+* Backend architecture
+* Complex system design
+* Database modeling
+* Performance optimization
+* Platform engineering
+
+---
+
+# 📫 Reach Me
+
+* Email: sebaila360@gmail.com
+* GitHub: https://github.com/sebakhan02
+
+---
+
+⭐ Always interested in **building systems that solve real operational problems with clean architecture and strong data design.**
